@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-ipo-board
+      name: '@local/dsh-ipo-board'
