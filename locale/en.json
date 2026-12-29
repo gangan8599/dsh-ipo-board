@@ -1,1 +1,6 @@
-{}
+{
+  "meta": {
+    "title": "IPO and refinancing board",
+    "description": "Adds an \"IPO board\" entry to the left sidebar below \"Workbench\". Clicking it returns to the current session and opens the full local board at http://127.0.0.1:3210 in a new built-in Browser tab, switching that tab to fullscreen. It requires the DSH desktop app with a working built-in Browser tab and the local share-ipo board service (launchd com.ipo.board) running. It does not show a summary panel or refresh plugin data on a timer; the board page has its own manual refresh button. Turning the plugin off removes the entry and the launcher page."
+  }
+}
